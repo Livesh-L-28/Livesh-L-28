@@ -203,6 +203,19 @@
 <p align="center"><img src="./assets/medical-llm-pipeline.gif" width="100%" alt="Medical Transformer LM Pipeline"/></p>
 </details>
 
+### 📂 More Engineering Projects
+
+| Project | Domain & Highlights | Stack |
+| :--- | :--- | :--- |
+| **[WealthOS](https://github.com/Livesh-L-28/WealthOS)** | Financial intelligence & portfolio optimization engine with vectorized risk metrics and HMAC-secured webhooks. | `Python` · `FastAPI` · `Quant` |
+| **[AI Visual Memory](https://github.com/Livesh-L-28/AI-Visual-Memory-System)** | Persistent spatial-temporal feature store with real-time object detection and visual memory querying. | `TypeScript` · `YOLOv8` · `OpenCV` |
+| **[SENTINEL AI](https://github.com/Livesh-L-28/AI_Agent_CV)** | Industrial safety intelligence platform featuring a 3D spatial digital twin & multi-agent verification. | `TypeScript` · `CV` · `Multi-Agent` |
+| **[AEGIS-Framework](https://github.com/Livesh-L-28/AEGIS-Framework)** | Multi-agent orchestration framework powering `logicfalcon` and structured reasoning pipelines. | `Python` · `Agents` |
+| **[BankSight](https://github.com/Livesh-L-28/banksight)** | Banking customer intelligence, churn risk modeling, and retention analytics platform. | `Python` · `ML` · `Analytics` |
+| **[LMS_System](https://github.com/Livesh-L-28/LMS_System)** | Learning Management System with geofenced attendance, task verification, and automated certification. | `TypeScript` · `Full-Stack` |
+| **[TexVibe-GST-Billing](https://github.com/Livesh-L-28/TexVibe-GST-Billing)** | Multi-company offline GST billing & invoicing desktop application. | `C#` · `.NET 8` · `WPF` · `SQLite` |
+| **[fastapi-cicd-lab](https://github.com/Livesh-L-28/fastapi-cicd-lab)** | Containerized FastAPI backend template with automated CI/CD deployment pipeline. | `FastAPI` · `Docker` · `GitHub Actions` |
+
 ---
 
 ## 💼 Experience & Education
