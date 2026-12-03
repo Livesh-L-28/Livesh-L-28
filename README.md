@@ -8,7 +8,7 @@
 
 <br><br>
 
-<a href="https://livesh-portfolio.vercel.app">
+<a href="https://livesh-porfolio.vercel.app/">
   <img src="https://img.shields.io/badge/Portfolio-0B1530?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
 </a>
 &nbsp;
@@ -250,6 +250,6 @@
   <br><br>
   <b><a href="mailto:liveshjaidj@gmail.com">Email</a></b> &bull;
   <b><a href="https://www.linkedin.com/in/livesh-l-aa9821322/">LinkedIn</a></b> &bull;
-  <b><a href="https://livesh-portfolio.vercel.app">Portfolio</a></b> &bull;
+  <b><a href="https://livesh-porfolio.vercel.app/">Portfolio</a></b> &bull;
   <b><a href="https://github.com/Livesh-L-28">GitHub</a></b>
 </div>
