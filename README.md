@@ -4,12 +4,9 @@
 
 <div align="center">
 
-# Livesh L
+<img src="./assets/banner.svg" width="100%" alt="Livesh L — AI & Systems Engineer Banner"/>
 
-**AI & Systems Engineer** — Building low-latency LLM security guardrails, continual ML optimizers, and hybrid RAG pipelines.  
-*Prev AI Intern @ Chargebee · B.Tech AI & Data Science (`8.53 CGPA`)*
-
-<br>
+<br><br>
 
 <a href="https://livesh-portfolio.vercel.app">
   <img src="https://img.shields.io/badge/Portfolio-0B1530?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
